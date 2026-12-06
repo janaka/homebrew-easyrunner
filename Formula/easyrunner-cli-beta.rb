@@ -1,8 +1,8 @@
 class EasyrunnerCliBeta < Formula
   desc "EasyRunner CLI - Beta version"
   homepage "https://easyrunner.xyz"
-  url "https://files.pythonhosted.org/packages/9c/39/75318f9ca114ac272032ee688fb722f06fda47b8cb2e24da38fc3aa220e4/easyrunner_cli-0.74.0b1-py3-none-any.whl"
-  sha256 "08c52413f95773e4ae6d4ef609ce63247a72f4a212a1a85c573a278f42adba58"
+  url "https://files.pythonhosted.org/packages/c2/35/85a5bed272c606f03506d7e66f38f340407da0bfbe9203a34ede60e015fc/easyrunner_cli-0.74.1b1-py3-none-any.whl"
+  sha256 "e36b8de200cef96d92b000c7b969e86240eb67883c1b14505dc20441ae57a61b"
 
   depends_on "python@3.13"
 
@@ -15,7 +15,7 @@ class EasyrunnerCliBeta < Formula
     pip = venv/"bin/pip"
     system pip, "install", "--upgrade", "pip"
     system pip, "install", "--upgrade", "setuptools", "wheel"
-    system pip, "install", "easyrunner-cli==0.74.0b1"
+    system pip, "install", "easyrunner-cli==0.74.1b1"
     
     # Create wrapper script for the command aliases defined in pyproject.toml (i.e. `er`, `easy`, etc.)
     %w[er easy].each do |cmd|
